@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "id_card_delete.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 686,
+    "lastModificationSignature": "ef5346cc08b4569600750502b737746dcfabf9cf88b5bd098e7683c52909fd7b",
+    "height": 24
+  }
+}

@@ -1,0 +1,60 @@
+PANORAMAS LARGES - SUPER MARIO WORLD
+
+FICHIERS PRETS A AFFICHER DANS UNE VUE 1280 x 720
+
+01_ciel_large.png      8192 x 720, ciel bleu et nuages, opaque
+02_lointain_large.png  8192 x 720, collines, ciel transparent
+
+Ces panoramas remplacent les petits motifs 01_ciel.png et 02_lointain.png.
+Leur largeur est quatre fois plus grande. Les nuages et groupes de collines
+ont ete reposes sur cette longueur avec des espacements et hauteurs varies.
+Il ne s'agit pas de quatre repetitions identiques de l'ancien motif de 512 px.
+Le premier ecran du debut est conserve pixel pour pixel.
+Les elements et leur palette viennent des rips du jeu, sans IA ni lissage.
+Cette extension est un nouvel agencement des motifs originaux, pas un export
+plus long trouve dans le jeu.
+
+VERSION MOBILE / FICHIERS LEGERS
+
+mobile/01_ciel_large.png      2048 x 180
+mobile/02_lointain_large.png  2048 x 180
+
+Ce sont les MEMES panoramas a leur resolution native. Pour les utiliser,
+conserver les dimensions logiques des composants a 8192 x 720 et ajouter
+props.style.imageRendering = pixelated. Les pixels seront affiches x4.
+Ne pas utiliser les deux resolutions d'un meme calque en meme temps.
+Les PNG natifs contiennent 16 fois moins de pixels que les versions x4.
+Ils gardent une largeur maximale de 2048 px pour les textures des fonds.
+
+POSITION DES COMPOSANTS
+
+Ciel et lointain : position.width=8192, position.height=720, position.y=0.
+La vue garde son cadre logique 1280 x 720.
+Le terrain reste a l'echelle 4 : 20480 x 720 pour l'image complete, ou les
+quatre morceaux de 5120 x 720 avec les positions decrites dans IMPORT.txt.
+
+LONGUEUR ET PARALLAXE
+
+Le terrain mesure 20480 px affiches. Pour une fenetre de 1280 px,
+CameraX ira au maximum a 19200 une fois sa limite adaptee au nouveau niveau.
+
+Avec lointain.position.x = -CameraX * 0.25 :
+deplacement maximal = 4800 px ; plus 1280 px visibles = 6080 px necessaires.
+Le panorama de 8192 px couvre donc le niveau entier sans devoir boucler.
+
+Le ciel peut suivre son propre tag ou sa propre propriete X pour avancer
+a sa vitesse, meme quand Mario est immobile. Dans le cas d'une avance
+indefinie, utiliser deux copies cote a cote et une position rebouclee sur
+8192 px, comme un ruban. Le fond de ciel a les deux bords bleus continus.
+Le lointain n'a pas besoin de cette boucle pour parcourir le niveau actuel.
+
+Ordre : ciel large -> lointain large -> terrain -> Mario et objets.
+
+APERCUS
+previews_wide/panorama_2x.png : vue d'ensemble des deux grands fonds.
+previews_wide/camera_native_*.png : plusieurs positions dans le niveau,
+avec la parallaxe de demonstration, sans modification de l'application.
+
+Les anciens petits PNG sont conserves. Les scripts temporaires sont
+tmp/PrepareWideMarioWorld.cs et tmp/prepare_wide_mario_world.ps1.
+Aucune modification dans Ignition, ses scripts, ses tags ou son conteneur.

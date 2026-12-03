@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "coin_0001.png"
+  ],
+  "attributes": {
+    "width": 64,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-29T18:33:28Z"
+    },
+    "size": 569,
+    "lastModificationSignature": "e7754494da27096f40ddf0973bcc9431c57e16830ed6160cb8ffb6cbfb7262b6",
+    "height": 64
+  }
+}

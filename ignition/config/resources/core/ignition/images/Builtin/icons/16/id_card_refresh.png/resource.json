@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "id_card_refresh.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 472,
+    "lastModificationSignature": "ced9e3cd15dcda5af761e135f8b2b59a6dffba3fbb24467b6bc61f4fa017091a",
+    "height": 16
+  }
+}

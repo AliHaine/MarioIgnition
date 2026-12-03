@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_idle_v3_0009.png"
+  ],
+  "attributes": {
+    "width": 84,
+    "format": "PNG",
+    "height": 126,
+    "size": 13664
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "lightbulb_on.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 955,
+    "lastModificationSignature": "e030949fae0d669557c7b5ea359c713df425dc1ccabc13d8f504b8581dc0048e",
+    "height": 32
+  }
+}

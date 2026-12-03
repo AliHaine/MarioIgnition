@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "walk.gif"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "GIF",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 56814,
+    "lastModificationSignature": "ed7f788530409c7147f1d0fa3fe26345fecc647095ad97b128ed5dffd7652f81",
+    "height": 128
+  }
+}

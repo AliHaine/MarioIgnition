@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_walk_v2_0010.png"
+  ],
+  "attributes": {
+    "width": 84,
+    "format": "PNG",
+    "height": 126,
+    "size": 13264
+  }
+}

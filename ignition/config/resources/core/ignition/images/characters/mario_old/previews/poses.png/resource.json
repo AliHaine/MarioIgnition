@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "poses.png"
+  ],
+  "attributes": {
+    "width": 820,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 50505,
+    "lastModificationSignature": "4b23400e08fa5b278caf66134fda9d928afb077aae12cf1337983a29e199d0d1",
+    "height": 1500
+  }
+}

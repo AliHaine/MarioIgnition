@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_idle_v3_0003.png"
+  ],
+  "attributes": {
+    "width": 84,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-29T22:22:16Z"
+    },
+    "size": 14026,
+    "lastModificationSignature": "277d86b03577eca536afb2d6a883ea61680d10d94dfaf929061c1fd85566a733",
+    "height": 126
+  }
+}

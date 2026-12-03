@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_crouch_0001.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 917,
+    "lastModificationSignature": "093acd251accf949613f0ca99116660a85431611c403d92c3aa40a49e64423f2",
+    "height": 128
+  }
+}

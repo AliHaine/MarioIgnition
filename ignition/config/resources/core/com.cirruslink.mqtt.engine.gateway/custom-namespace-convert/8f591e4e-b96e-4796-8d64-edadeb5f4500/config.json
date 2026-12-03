@@ -1,0 +1,7 @@
+{
+  "customNamespace": "MarioInputs",
+  "orderIndex": 0,
+  "regex": false,
+  "replacement": "_",
+  "source": "."
+}

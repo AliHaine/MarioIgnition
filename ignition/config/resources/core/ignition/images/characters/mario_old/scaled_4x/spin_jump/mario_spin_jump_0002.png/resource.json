@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_spin_jump_0002.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 1562,
+    "lastModificationSignature": "465f4790b904dc1b3ab9d23b6bcdba1c671f45ba57c4071e52c734543182debf",
+    "height": 128
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "handleTimerEvent.py"
+  ],
+  "attributes": {
+    "sharedThread": true,
+    "delay": 50,
+    "lastModificationSignature": "3783ce70b0718be7f1277d134c4f8cf0641e41d645899f320b878a637bc9d842",
+    "fixedDelay": true,
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T20:30:34Z"
+    },
+    "enabled": true
+  }
+}

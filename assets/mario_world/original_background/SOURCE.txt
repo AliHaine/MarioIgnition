@@ -1,0 +1,24 @@
+SUPER MARIO WORLD - FOND D'ORIGINE, SANS REAGENCEMENT
+
+Source utilisateur : assets/SNES - Super Mario World - Backgrounds - Backgrounds.png
+Rectangle extrait dans la planche : X=1036, Y=1788, largeur=512, hauteur=432.
+Le turquoise de remplacement RGB(0,132,132) a ete remplace par RGB(0,96,184),
+le bleu fourni parmi les couleurs de ciel de cette meme planche.
+Aucun autre pixel du fond complet n'a ete modifie.
+
+fond_original_complet.png : extraction 512 x 432 avec bleu du jeu.
+fond_original_512x180.png : cadrage aux lignes 144 a 323 de ce fond,
+pour le cadre logique 320 x 180 affiche en 1280 x 720.
+fond_original_repete_2048x180.png : quatre copies consecutives strictement
+identiques du cadrage, sans deplacement de collines ni nouvelle composition.
+Affichage de cette version longue : composant 8192 x 720, imageRendering=pixelated.
+apercu_original.png : fond et terrain au debut du niveau, agrandis sans lissage.
+
+Dans cette extraction fidele, les nuages et les collines restent ensemble.
+Ils defilent donc ensemble. Un mouvement independant des nuages necessiterait
+de nouveau une separation et la restauration des parties de collines cachees.
+Les anciennes versions separees sont conservees mais ne sont pas ce fond intact.
+
+Source publique : https://www.spriters-resource.com/snes/smarioworld/asset/4584/
+Rip : Mister Man ; jeu : Nintendo.
+Aucune modification dans Ignition. Sources et versions precedentes conservees.

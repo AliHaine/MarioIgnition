@@ -1,0 +1,39 @@
+# Local scratch files and archived notes
+tmp/
+/.dip/
+*.tmp
+*.bak
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment variables (keep a shareable example if present)
+.env
+.env.*
+!.env.example
+
+# Backups and logs
+/backups/
+*.gwbk
+*.log
+*.log.*
+
+# Ignition internal resource snapshots and migration reports
+**/.resources/
+**/conversion-report.txt
+/ignition/**/migration-log-*.md
+
+# Gateway-local configuration, certificates and keystores
+/ignition/config/local/
+/ignition/config/resources/local/
+
+# Persisted Memory Tag values, including SQLite journal files
+# Tag definitions and configuration-persisted level data remain tracked.
+**/valueStore.idb*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,113 @@
+SUPER MARIO WORLD - YOSHI'S ISLAND 1 - TROIS CALQUES SEPARES
+
+MISE A JOUR : UTILISER LES PANORAMAS LARGES
+
+01_ciel_large.png et 02_lointain_large.png font chacun 8192 x 720.
+Leurs versions natives legeres sont dans mobile/, en 2048 x 180.
+Le terrain 03_terrain.png et ses quatre morceaux restent les memes.
+Lire IMPORT_LARGE.txt pour la nouvelle configuration recommandee.
+Les dimensions 512 x 180 documentees ci-dessous concernent les anciens
+motifs courts, conserves uniquement comme sources et variantes.
+
+FICHIERS PRINCIPAUX, A LA RESOLUTION NATIVE DU PIXEL ART
+
+01_ciel.png       512 x 180    bleu du jeu + nuages complets du jeu, opaque
+02_lointain.png   512 x 180    collines bleues, fond transparent, sans nuages
+03_terrain.png   5120 x 180    terrain du niveau, fond transparent
+
+Ordre : ciel -> lointain -> terrain -> Mario et objets de gameplay.
+Le ciel est independant : il peut bouger sur son propre X et a sa propre
+vitesse. Aucun tag ni timer n'a ete ajoute pour ce deplacement.
+
+RESOLUTION DU FICHIER ET DIMENSIONS DANS LA VUE
+
+Pour une vue de jeu 1280 x 720, les images natives se presentent a l'echelle 4 :
+ciel : composant de 2048 x 720, Y=0
+lointain : composant de 2048 x 720, Y=0
+terrain complet : composant de 20480 x 720, Y=0
+
+Ajouter props.style.imageRendering = pixelated sur les images natives, pour
+conserver les pixels nets pendant l'agrandissement. Garder les proportions.
+scaled_4x/ contient aussi ciel et lointain deja agrandis exactement x4 sans
+lissage. Choisir soit le fichier natif, soit sa version x4, pas les deux.
+
+DEFILEMENT
+
+Le ciel et le lointain sont des motifs de 512 px natifs, soit 2048 px affiches.
+Pour defiler au-dela de leur largeur, utiliser deux copies du meme calque,
+placees cote a cote, avec un decalage commun reboucle sur 2048 px.
+La seconde copie doit etre a X = premiere copie X + 2048.
+Ne pas etirer un seul motif sur toute la longueur du niveau.
+
+La position du ciel pourra venir d'une propriete ou d'un tag distinct,
+actualise au rythme voulu. Le lointain pourra suivre une fraction de CameraX,
+et le terrain suivra -CameraX. Ces reglages ne sont pas encore appliques.
+
+MOBILE ET TERRAIN DECOUPE
+
+terrain_parts/ contient quatre morceaux consecutifs, tous en 1280 x 180 natifs :
+terrain_00.png : debut du niveau
+terrain_01.png : deuxieme portion
+terrain_02.png : troisieme portion
+terrain_03.png : fin du niveau
+
+Ils recollent exactement au terrain complet, sans chevauchement ni trou ajoute.
+Dans la vue a l'echelle 4, chaque morceau fait 5120 x 720 et leurs X dans le
+monde sont respectivement 0, 5120, 10240 et 15360, avant retrait de CameraX.
+Ce decoupage limite la largeur des textures chargees a 1280 px pour le terrain.
+La hauteur logique reste 720 ; le cadrage responsive reste a faire dans
+Perspective. Aucun test sur un telephone reel n'a ete effectue.
+
+CADRAGE ET SOL
+
+La fenetre logique est 320 x 180, agrandie x4 en 1280 x 720.
+Le terrain utilise les lignes 224 a 403 de la carte originale (5120 x 432).
+Le sol plat du debut commence vers Y=648 a l'echelle 4. Il faudra aligner les
+pieds du futur sprite Mario sur ce sol ; l'ancien placement Wii n'est pas
+automatiquement adapte.
+La largeur du niveau affiche est 20480 px. Pour une fenetre de 1280 px,
+la limite droite de camera correspondante serait 19200 px.
+Les anciens scripts et leurs limites n'ont pas ete modifies.
+
+NETTOYAGE ET ELEMENTS INTERACTIFS
+
+Le terrain conserve les reliefs, les tuyaux, les buissons, le panneau fleche
+et les plateformes de nuages statiques du niveau original.
+Les blocs jaunes / ? / gris, pieces Dragon, lune 3UP et portes de checkpoint
+et d'arrivee ont ete retires du decor fixe pour etre ajoutes separement plus tard.
+removed_objects.csv donne les rectangles retires dans les coordonnees natives
+de la carte source, avant recadrage (donc Y_source - 224 dans les PNG principaux).
+La zone souterraine n'est pas incluse dans cette carte.
+Les reliefs et les trous sont uniquement visuels ici : les collisions restent
+a implementer dans le moteur Ignition.
+
+Les collines et les nuages partageaient une image aplatie dans la planche.
+Pour permettre deux defilements independants, les zones de collines masquees
+par les nuages ont ete restaurees avec les motifs de piliers presents dans
+la meme planche, en conservant la palette d'origine. Le ciel utilise des
+nuages complets extraits de cette planche et une disposition distincte ;
+les nuages partiellement caches dans l'original ne sont pas laisses coupes.
+Le bleu utilise est RGB(0,96,184), un des echantillons de ciel fournis dans
+la planche. Pas de generation IA, de flou ajoute ni de changement de style.
+
+PREVIEWS ET SOURCES
+
+previews/camera_native_0.png montre le debut du niveau en 1280 x 720.
+Les autres apercus montrent plusieurs positions dans le niveau et la fin.
+previews/mobile_landscape_640x360.png montre une reduction proportionnelle.
+Ne pas importer les apercus comme calques du jeu.
+native_full/terrain_clean_5120x432.png conserve la carte de terrain nettoyee
+a sa hauteur d'origine, pour un autre cadrage si necessaire.
+
+Sources fournies par l'utilisateur, conservees sans modification dans assets/ :
+SNES - Super Mario World - Backgrounds - Backgrounds.png
+SNES - Super Mario World - Yoshi's Island Stages - Yoshi's Island 1.png
+
+Pages des rips :
+https://www.spriters-resource.com/snes/smarioworld/asset/4584/
+https://www.spriters-resource.com/snes/smarioworld/asset/110271/
+Credits : Nintendo ; Backgrounds rippe par Mister Man ; niveau publie par
+Barack Obama avec contribution de JJOfficial, selon les fiches du site.
+
+Outils temporaires : tmp/PrepareMarioWorld.cs et tmp/prepare_mario_world.ps1.
+Aucun import ni modification effectue dans Ignition, ses tags ou ses scripts.

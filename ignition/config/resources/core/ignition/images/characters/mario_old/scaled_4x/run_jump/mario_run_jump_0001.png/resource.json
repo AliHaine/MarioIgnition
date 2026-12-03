@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_run_jump_0001.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 1231,
+    "lastModificationSignature": "0d2faa930c6483a3446ff401f2dddf76c92e3ec2b802e9fab37e75d3fb66c4b3",
+    "height": 128
+  }
+}

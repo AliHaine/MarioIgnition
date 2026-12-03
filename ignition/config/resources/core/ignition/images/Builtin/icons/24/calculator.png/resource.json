@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "calculator.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 426,
+    "lastModificationSignature": "8962cb01d1616ccebd82f426357a3a71f3932d40ff320e43b9d6ff2d610d2c40",
+    "height": 24
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "navigate_up.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 492,
+    "lastModificationSignature": "889dc2dc4cb2eb7dd5892881cddfa2b2e3f7030f484d5240175475c05ac35c30",
+    "height": 24
+  }
+}

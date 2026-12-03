@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_walk_0005.png"
+  ],
+  "attributes": {
+    "width": 84,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-29T22:22:17Z"
+    },
+    "size": 12917,
+    "lastModificationSignature": "b93447ed08d63690bf4b9e4cda6a0215c3e906ad6eb67ffcb3f3ccb2da15aeb5",
+    "height": 126
+  }
+}

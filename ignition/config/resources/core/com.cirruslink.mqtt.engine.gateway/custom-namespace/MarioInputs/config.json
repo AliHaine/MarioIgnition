@@ -1,0 +1,9 @@
+{
+  "charset": "UTF_8",
+  "disableAutoAddServerSets": false,
+  "jsonPayload": true,
+  "numbersAsFloats": false,
+  "qos1": false,
+  "subscription": "mario/input/#",
+  "writableTags": false
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "world_1_1.png"
+  ],
+  "attributes": {
+    "size": 67945,
+    "lastModificationSignature": "88d7954355a64b150bc7ebad418795f76e0c798dd2bf5f720bff53aed2f28154",
+    "width": 5120,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:21:14Z"
+    },
+    "height": 180
+  }
+}

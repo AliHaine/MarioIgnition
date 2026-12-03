@@ -1,0 +1,58 @@
+MARIO - SUPER MARIO WORLD (SNES)
+
+Source : SNES - Super Mario World - Playable Characters - Mario.png
+Planche originale de Mister Man :
+https://www.spriters-resource.com/snes/smarioworld/asset/53664/
+
+Dossier mario/ : grand Mario, a utiliser en priorite avec notre decor.
+Dossier small_mario/ : petit Mario, optionnel.
+
+Chaque animation est dans son propre dossier. Exemple :
+mario/walk/mario_walk_0001.png
+mario/walk/mario_walk_0002.png
+mario/walk/mario_walk_0003.png
+
+Nombre de poses :
+                      grand Mario     petit Mario
+idle                       1               1
+walk                       3               2
+run                        3               2
+jump                       1               1
+fall                       1               1
+run_jump                   1               1
+spin_jump                  4               4
+skid                       1               1
+crouch                     1               1
+look_up                    1               1
+
+idle est une pose fixe. jump et fall sont des poses selon la phase du saut,
+pas une animation de 14 images comme notre ancien Mario Wii.
+walk, run et spin_jump peuvent etre joues en boucle.
+Les GIF dans previews/ servent uniquement a verifier visuellement les poses :
+leur cadence d'exemple n'est pas une reproduction du moteur SNES.
+
+Toutes les images natives : 32 x 32, fond transparent, Mario face a droite.
+Les pixels du personnage sont conserves, sans lissage ni retouche.
+Les fonds et cadres turquoise de la planche ont ete supprimes.
+Correction : les pixels noirs des contours restent totalement opaques.
+Reimporter les PNG corriges a la place des anciennes images dans Ignition.
+Les doublons identiques ont ete retires du petit Mario.
+Le cadrage commun conserve les decalages de pose de la planche originale ;
+les petits mouvements verticaux de la marche ne sont pas un recadrage variable.
+
+Pour notre decor agrandi x4 : utiliser un composant Image de 128 x 128.
+Soit importer les versions natives et ajouter props.style.imageRendering=pixelated,
+soit importer les PNG de scaled_4x/, deja agrandis exactement a 128 x 128.
+Ne pas melanger les deux versions dans une meme animation.
+props.fit.mode=contain. Retourner vers la gauche avec scaleX(-1), comme avant.
+Le bas du canevas contient une marge : positionner les pieds sur le terrain,
+pas automatiquement le bord inferieur de l'image.
+Avec les contours noirs corriges, l'idle du grand Mario descend jusqu'a la
+derniere ligne du canevas. Sur le sol de depart a Y=648, utiliser :
+position.width=128, position.height=128, position.y=520-JumpHeight.
+
+L'ancien script d'animation Wii doit etre adapte aux nouveaux noms et nombres
+de frames. Aucun script, tag, image ou conteneur Ignition n'a ete modifie.
+
+frames.csv donne les rectangles source exacts et les noms des fichiers.
+verification.txt contient les controles effectues.

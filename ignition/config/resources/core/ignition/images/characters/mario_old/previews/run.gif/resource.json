@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "run.gif"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "GIF",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 56814,
+    "lastModificationSignature": "19ce45a572e02b474f5082373690362b8add950b05fe4cd1eab204ae8702d90d",
+    "height": 128
+  }
+}

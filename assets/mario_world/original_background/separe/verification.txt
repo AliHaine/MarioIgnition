@@ -1,0 +1,5 @@
+Original viewport: 512 x 180. Long strips: 2048 x 180 (four identical repetitions).
+Initial composite compared with original: 0 different pixels, including all repeated copies.
+Cloud pixels extracted: 5073. No original cloud or visible hill was repositioned.
+Hidden hill surfaces under clouds use repairs from the same source artwork.
+No changes to Ignition.

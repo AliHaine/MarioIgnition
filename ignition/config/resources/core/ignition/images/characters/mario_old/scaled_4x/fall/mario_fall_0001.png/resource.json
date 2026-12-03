@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_fall_0001.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 1510,
+    "lastModificationSignature": "3b0bcc7d507d26aebcdbc3fe7b5da0baee386098b83d7e9ce872ce9f28e28bae",
+    "height": 128
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_jump_0008.png"
+  ],
+  "attributes": {
+    "width": 84,
+    "format": "PNG",
+    "height": 126,
+    "size": 12337
+  }
+}

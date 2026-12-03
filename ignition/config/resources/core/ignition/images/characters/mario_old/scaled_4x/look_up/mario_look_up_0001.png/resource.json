@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_look_up_0001.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 1109,
+    "lastModificationSignature": "ff4a1ca9c5855cdf17561136a0fb9f2516e5b10091a0e0f2cda6fd568b34ff28",
+    "height": 128
+  }
+}

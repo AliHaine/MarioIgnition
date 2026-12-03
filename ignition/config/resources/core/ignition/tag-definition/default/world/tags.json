@@ -1,0 +1,8 @@
+[
+  {
+    "dataType": "Document",
+    "name": "Collisions",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]

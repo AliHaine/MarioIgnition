@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_skid_0001.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 452,
+    "lastModificationSignature": "02b57e661ca6de89c6fabd212639e2912c0f31f36ebd466332072c22eeda213b",
+    "height": 32
+  }
+}

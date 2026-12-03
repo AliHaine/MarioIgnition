@@ -1,0 +1,28 @@
+Fond original Super Mario World separe
+
+Ordre des plans, du fond vers le premier plan :
+1. 00_ciel_bleu.png (ou simplement une couleur de fond #0060B8)
+2. 01_lointain.png : collines sur fond transparent
+3. 02_nuages.png : nuages sur fond transparent
+4. Le terrain, puis les objets et Mario
+
+Les nuages passent devant certaines collines dans l'image originale :
+conserver cet ordre pour retrouver exactement le meme rendu.
+
+Les trois PNG principaux mesurent 2048 x 180 pixels : quatre repetitions
+strictement identiques du motif original de 512 x 180, sans rearrangement.
+Pour une scene de 1280 x 720, afficher chaque bande a 8192 x 720.
+Les fichiers scaled_4x sont deja agrandis sans lissage a ces dimensions.
+Les versions natives sont beaucoup plus legeres, notamment pour mobile.
+
+Position initiale commune : x=0, y=0. Ensuite faire varier independamment
+le x du lointain et celui des nuages. Garder y fixe.
+Pour une boucle sans raccord, la periode est 512 pixels natifs,
+soit 2048 pixels a l'echelle x4.
+
+Verification : la recomposition initiale des trois plans correspond
+pixel pour pixel au fond original (0 pixels differents).
+Les parties de collines initialement cachees sous les nuages ont ete
+completees a partir du meme graphisme, pour permettre leur deplacement.
+
+Aucun import ni changement effectue dans Ignition.

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "media_play.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 636,
+    "lastModificationSignature": "69604b0e238aa8408882242a97dfca8457309a5b958966dc91575e8aa47a25ad",
+    "height": 32
+  }
+}

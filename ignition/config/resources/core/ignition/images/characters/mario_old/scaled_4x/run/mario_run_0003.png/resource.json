@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_run_0003.png"
+  ],
+  "attributes": {
+    "width": 128,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-30T23:44:53Z"
+    },
+    "size": 1405,
+    "lastModificationSignature": "7f3d88de7a4f31bc7c410cdd845c25849e01d00386b7ed4bc2f0229d033203a4",
+    "height": 128
+  }
+}

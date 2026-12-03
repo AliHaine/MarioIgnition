@@ -1,0 +1,76 @@
+name: mario-ignition
+
+services:
+  ignition:
+    image: inductiveautomation/ignition:8.3.10
+    container_name: mario-ignition
+    restart: unless-stopped
+    environment:
+      # Ignition requires this to be Y at startup; set it after reviewing its EULA.
+      ACCEPT_IGNITION_EULA: ${ACCEPT_IGNITION_EULA:-N}
+      GATEWAY_ADMIN_USERNAME: admin
+      GATEWAY_ADMIN_PASSWORD: admin
+      TZ: Europe/Paris
+    ports:
+      - "127.0.0.1:8088:8088"
+    volumes:
+      - ignition_data:/usr/local/bin/ignition/data
+      - ./ignition/projects:/usr/local/bin/ignition/data/projects
+      - ./ignition/config:/usr/local/bin/ignition/data/config
+    depends_on:
+      - hivemq
+      - postgres
+    networks:
+      - mario
+
+  hivemq:
+    image: hivemq/hivemq-ce:2026.5
+    container_name: mario-hivemq
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - hivemq_data:/opt/hivemq/data
+    networks:
+      - mario
+
+  postgres:
+    image: postgres:19
+    container_name: mario-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: mario
+      TZ: Europe/Paris
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    networks:
+      - mario
+
+  grafana:
+    image: grafana/grafana:13.2.7
+    container_name: mario-grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      TZ: Europe/Paris
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+    networks:
+      - mario
+
+networks:
+  mario:
+    name: mario-ignition
+
+volumes:
+  ignition_data:
+  hivemq_data:
+  grafana_data:
+  postgres_data:

@@ -1,0 +1,29 @@
+[
+  {
+    "dataType": "Float4",
+    "name": "DirectionX",
+    "sourceTagPath": "[MQTT Engine]mario/input/direction",
+    "tagType": "AtomicTag",
+    "valueSource": "reference"
+  },
+  {
+    "dataType": "Float4",
+    "name": "PlayerX",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float4",
+    "defaultValue": 200.0,
+    "name": "PlayerZ",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "sourceTagPath": "[MQTT Engine]mario/input/jump",
+    "valueSource": "reference",
+    "dataType": "Int4",
+    "tagType": "AtomicTag",
+    "name": "Jump"
+  }
+]

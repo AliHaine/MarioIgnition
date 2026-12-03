@@ -1,0 +1,76 @@
+[
+  {
+    "dataType": "Float8",
+    "defaultValue": 0,
+    "name": "CameraX",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float8",
+    "defaultValue": 0.0,
+    "name": "JumpHeight",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "defaultValue": false,
+    "name": "JumpWasPressed",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "defaultValue": true,
+    "name": "OnGround",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "String",
+    "defaultValue": "idle",
+    "name": "PlayerAnimation",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "defaultValue": 1,
+    "name": "PlayerFacing",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "defaultValue": 0,
+    "name": "PlayerFrame",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "String",
+    "defaultValue": "/system/images/mario_0001.png",
+    "name": "PlayerSpritePath",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "defaultValue": 0,
+    "name": "VelocityX",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float8",
+    "defaultValue": 0.0,
+    "name": "VelocityY",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float8",
+    "defaultValue": 0,
+    "name": "WalkPhase",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "scope": "A",
+  "description": "Default \"loopback\" connection to Ignition\u0027s OPC UA server",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "unknown",
+      "timestamp": "2026-11-25T18:31:34Z"
+    },
+    "uuid": "591eade9-9ae1-4a5e-a7fa-770db91ce79c",
+    "lastModificationSignature": "35b6c0442956deb97e887ab31675e278af66a463140e92eb6fc70511ee1c1c07"
+  }
+}

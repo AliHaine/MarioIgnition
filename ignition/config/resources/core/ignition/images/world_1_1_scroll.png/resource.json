@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "world_1_1_scroll.png"
+  ],
+  "attributes": {
+    "width": 0,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-26T00:37:42Z"
+    },
+    "size": 101010,
+    "lastModificationSignature": "9cf072d9a6dc182e2b2ebf83e5fb65acfa9414d3ec2c3274acb274a7cd04e64e",
+    "height": 0
+  }
+}

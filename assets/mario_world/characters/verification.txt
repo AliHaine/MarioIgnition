@@ -1,0 +1,22 @@
+Source sprite pixels preserved exactly, with horizontal mirror to face right. Only the four turquoise background colors replaced with alpha=0. Black outlines explicitly checked as fully opaque (2354 source black pixels checked, including duplicate poses). All PNGs decoded and compared exactly. Common 32x32 canvas. Original pose offsets retained.
+
+mario/idle: 1
+mario/walk: 3
+mario/run: 3
+mario/jump: 1
+mario/fall: 1
+mario/run_jump: 1
+mario/spin_jump: 4
+mario/skid: 1
+mario/crouch: 1
+mario/look_up: 1
+small_mario/idle: 1
+small_mario/walk: 2
+small_mario/run: 2
+small_mario/jump: 1
+small_mario/fall: 1
+small_mario/run_jump: 1
+small_mario/spin_jump: 4
+small_mario/skid: 1
+small_mario/crouch: 1
+small_mario/look_up: 1

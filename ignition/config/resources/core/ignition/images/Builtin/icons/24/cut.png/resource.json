@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "cut.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-25T18:31:21Z"
+    },
+    "size": 1003,
+    "lastModificationSignature": "c8606f49b6256dc03d0112a11ac9d2996b960aeab793e073e1f77ae6c7cb5152",
+    "height": 24
+  }
+}
