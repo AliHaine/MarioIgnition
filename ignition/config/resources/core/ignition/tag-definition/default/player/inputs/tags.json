@@ -1,0 +1,16 @@
+[
+  {
+    "dataType": "Float4",
+    "name": "DirectionX",
+    "sourceTagPath": "[MQTT Engine]mario/input/direction",
+    "tagType": "AtomicTag",
+    "valueSource": "reference"
+  },
+  {
+    "dataType": "Int4",
+    "name": "Jump",
+    "sourceTagPath": "[MQTT Engine]mario/input/jump",
+    "tagType": "AtomicTag",
+    "valueSource": "reference"
+  }
+]

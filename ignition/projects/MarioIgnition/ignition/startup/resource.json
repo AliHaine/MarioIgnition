@@ -1,0 +1,17 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "onStartup.py"
+  ],
+  "attributes": {
+    "lastModificationSignature": "18c17f0190f11402296cd65669e884d611d8588ba56451bc446ba89fb672f130",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-13T19:57:58Z"
+    },
+    "enabled": true
+  }
+}

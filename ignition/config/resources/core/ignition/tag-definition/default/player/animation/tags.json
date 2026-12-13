@@ -1,0 +1,35 @@
+[
+  {
+    "defaultValue": 1,
+    "name": "Facing",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "defaultValue": 0,
+    "name": "Frame",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "String",
+    "defaultValue": "/system/images/characters/mario_old/idle/mario_idle_0001.png",
+    "name": "SpritePath",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "String",
+    "defaultValue": "idle",
+    "name": "State",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float8",
+    "defaultValue": 0.0,
+    "name": "WalkPhase",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]

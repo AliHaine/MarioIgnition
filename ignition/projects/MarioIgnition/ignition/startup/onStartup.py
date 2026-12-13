@@ -1,0 +1,2 @@
+def onStartup():
+	level.load()

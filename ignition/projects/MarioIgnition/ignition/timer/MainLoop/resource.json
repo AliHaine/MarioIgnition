@@ -7,13 +7,13 @@
     "handleTimerEvent.py"
   ],
   "attributes": {
-    "sharedThread": true,
-    "delay": 1000,
-    "lastModificationSignature": "2232b4fa938644f9858fb060f8f4a1c1efc420ec048eb3d835cc68d1245607e5",
+    "sharedThread": false,
+    "delay": 20,
+    "lastModificationSignature": "4f04cfe8e858a7b7d0237b867824b0d3445849efc4d5990269bac9bef8ac4368",
     "fixedDelay": true,
     "lastModification": {
       "actor": "admin",
-      "timestamp": "2026-12-03T20:21:14Z"
+      "timestamp": "2026-12-13T19:35:44Z"
     },
     "enabled": true
   }

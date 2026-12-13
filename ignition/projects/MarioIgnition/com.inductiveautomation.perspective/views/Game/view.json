@@ -21,7 +21,7 @@
           "position.x": {
             "binding": {
               "config": {
-                "expression": "-{[default]player/CameraX} / 1280.0"
+                "expression": "-{[default]camera/CameraX} / 1280.0"
               },
               "type": "expr"
             }
@@ -31,8 +31,10 @@
           "fit": {
             "mode": "fill"
           },
-          "imageRendering": "pixelated",
-          "source": "/system/images/background/world_1_1.png"
+          "source": "/system/images/background/world_1_1.png",
+          "style": {
+            "imageRendering": "pixelated"
+          }
         },
         "type": "ia.display.image"
       },
@@ -41,14 +43,14 @@
           "name": "mario_0001"
         },
         "position": {
-          "height": 0.1278,
-          "width": 0.0572
+          "height": 0.178,
+          "width": 0.1
         },
         "propConfig": {
           "position.x": {
             "binding": {
               "config": {
-                "expression": "({[default]inputs/PlayerX} - {[default]player/CameraX}) / 1280.0"
+                "expression": "({[default]player/PlayerX} - {[default]camera/CameraX}) / 1280.0"
               },
               "type": "expr"
             }
@@ -56,7 +58,7 @@
           "position.y": {
             "binding": {
               "config": {
-                "expression": "(392.0 - {[default]player/JumpHeight}) / 720.0"
+                "expression": "({[default]player/PlayerY} - 128.0) / 720.0"
               },
               "type": "expr"
             }
@@ -66,7 +68,7 @@
               "config": {
                 "fallbackDelay": 2.5,
                 "mode": "direct",
-                "tagPath": "[default]player/PlayerSpritePath"
+                "tagPath": "[default]player/animation/SpritePath"
               },
               "type": "tag"
             }
@@ -74,7 +76,7 @@
           "props.style.transform": {
             "binding": {
               "config": {
-                "expression": "if({[default]player/PlayerFacing} \u003c 0,\r\n   \"scaleX(-1)\",\r\n   \"scaleX(1)\")"
+                "expression": "if(\r\n    {[default]player/animation/Facing} \u003c 0,\r\n    \"scaleX(-1)\",\r\n    \"scaleX(1)\"\r\n)"
               },
               "type": "expr"
             }
@@ -82,9 +84,10 @@
         },
         "props": {
           "fit": {
-            "height": 256,
-            "mode": "contain",
-            "width": 256
+            "mode": "contain"
+          },
+          "style": {
+            "imageRendering": "pixelated"
           }
         },
         "type": "ia.display.image"

@@ -1,0 +1,9 @@
+[
+  {
+    "dataType": "Float8",
+    "defaultValue": 0.0,
+    "name": "CameraX",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]

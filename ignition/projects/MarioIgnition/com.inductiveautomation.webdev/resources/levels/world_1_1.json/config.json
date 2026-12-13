@@ -1,0 +1,5 @@
+{
+  "resource-type": "text-resource",
+  "content-type": "application/json",
+  "text": "{\r\n  \"minX\": 0,\r\n  \"maxX\": 576,\r\n  \"surfaces\": [\r\n    {\r\n      \"id\": \"sol_depart\",\r\n      \"x\": 0,\r\n      \"y\": 648,\r\n      \"width\": 704\r\n    }\r\n  ]\r\n}"
+}
