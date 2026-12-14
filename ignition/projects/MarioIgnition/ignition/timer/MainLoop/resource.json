@@ -9,11 +9,11 @@
   "attributes": {
     "sharedThread": false,
     "delay": 20,
-    "lastModificationSignature": "d5b099d2d3f40ffd84554a06a9d4a8b39094e86bacc825d69f82b2b41e4cefe6",
+    "lastModificationSignature": "64017dc5cbb8f9dc4877bf669992ed93f06a4ee0fff9668dcc47f69c404e7c4d",
     "fixedDelay": true,
     "lastModification": {
       "actor": "admin",
-      "timestamp": "2026-12-14T19:17:43Z"
+      "timestamp": "2026-12-14T20:48:21Z"
     },
     "enabled": true
   }

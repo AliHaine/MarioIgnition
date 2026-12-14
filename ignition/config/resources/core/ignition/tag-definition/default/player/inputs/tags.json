@@ -7,9 +7,29 @@
     "valueSource": "reference"
   },
   {
+    "defaultValue": 0,
+    "name": "DirectionY",
+    "sourceTagPath": "[MQTT Engine]mario/input/direction_y",
+    "tagType": "AtomicTag",
+    "value": 0,
+    "valueSource": "reference"
+  },
+  {
     "dataType": "Int4",
     "name": "Jump",
     "sourceTagPath": "[MQTT Engine]mario/input/jump",
+    "tagType": "AtomicTag",
+    "valueSource": "reference"
+  },
+  {
+    "name": "Run",
+    "sourceTagPath": "[MQTT Engine]mario/input/run",
+    "tagType": "AtomicTag",
+    "valueSource": "reference"
+  },
+  {
+    "name": "SpinJump",
+    "sourceTagPath": "[MQTT Engine]mario/input/spin_jump",
     "tagType": "AtomicTag",
     "valueSource": "reference"
   }

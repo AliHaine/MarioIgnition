@@ -1,40 +1,38 @@
-SPRITE_FOLDER = "/system/images/characters/mario_old/"
-WALK_CYCLE_DISTANCE = 120.0
+import smw
+
+FOLDER = "/system/images/characters/mario_old/"
 
 
-def update(state):
-    direction = int(state["direction"])
-
-    if direction in (-1, 1):
-        state["facing"] = direction
-
-    distance = abs(
-        float(state["x"]) - float(state["previousX"])
-    )
-
-    phase = float(state["walkPhase"]) % 1.0
-    frame = 0
-
-    if not state["onGround"]:
-        animation = "jump" if state["vy"] > 0.0 else "fall"
-
-    elif distance > 0.01:
-        animation = "walk"
-        phase = (
-            phase + distance / WALK_CYCLE_DISTANCE
-        ) % 1.0
-        frame = int(phase * 3)
-
+def update(s):
+    speed = abs(smw.high(s["speedX"]))
+    number = 1
+    if s["spinning"] and not s["onGround"]:
+        name = "spin_jump"
+        number = (int(s["tick"]) // 2) % 4 + 1
+    elif s["sliding"]:
+        name = "slide"
+    elif s["crouching"]:
+        name = "crouch"
+    elif not s["onGround"]:
+        if int(s["speedY"]) >= 0:
+            name = "fall"
+        elif int(s["airState"]) == 12:
+            name = "run_jump"
+        else:
+            name = "jump"
+    elif s["skidding"]:
+        name = "skid"
+    elif speed:
+        name = "run" if speed >= 47 else "walk"
+        if int(s["poseTimer"]) == 0:
+            s["walkPose"] = (int(s["walkPose"]) - 1) % 3
+            offset = int(s["slopeType"]) | min(7, speed // 8)
+            s["poseTimer"] = smw.WALK_TIMER[min(offset, len(smw.WALK_TIMER) - 1)]
+        number = int(s["walkPose"]) + 1
+    elif int(s["directionY"]) < 0:
+        name = "look_up"
     else:
-        animation = "idle"
-        phase = 0.0
-
-    state["animation"] = animation
-    state["frame"] = frame
-    state["walkPhase"] = phase
-
-    state["sprite"] = (
-        SPRITE_FOLDER
-        + "%s/mario_%s_%04d.png"
-        % (animation, animation, frame + 1)
-    )
+        name = "idle"
+    s["animation"] = name
+    s["frame"] = number - 1
+    s["sprite"] = FOLDER + "%s/mario_%s_%04d.png" % (name, name, number)

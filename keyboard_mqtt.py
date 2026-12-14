@@ -9,6 +9,13 @@ BROKER = "127.0.0.1"
 PORT = 1883
 TOPIC = "mario/input/direction"
 JUMP_TOPIC = "mario/input/jump"
+TOPICS = (
+    TOPIC,
+    JUMP_TOPIC,
+    "mario/input/direction_y",
+    "mario/input/run",
+    "mario/input/spin_jump"
+)
 
 get_key = ctypes.windll.user32.GetAsyncKeyState
 get_key.argtypes = [ctypes.c_int]
@@ -38,8 +45,15 @@ def main():
                 if time.monotonic() >= deadline:
                     raise ConnectionError("Le broker ne repond pas")
                 continue
-            state = (int(down(0x44)) - int(down(0x41)), int(down(0x20)))
-            for index, topic in enumerate((TOPIC, JUMP_TOPIC)):
+            state = (
+                int(down(0x44)) - int(down(0x41)),  # D / A
+                int(down(0x20)),                    # Espace
+                int(down(0x53)) - int(down(0x57)),  # S / W
+                int(down(0x10)),                    # Maj
+                int(down(0x45))                     # E
+            )
+
+            for index, topic in enumerate(TOPICS):
                 if previous is None or state[index] != previous[index]:
                     client.publish(topic, str(state[index]), qos=1)
             previous = state
@@ -50,7 +64,10 @@ def main():
     finally:
         try:
             if client.is_connected():
-                pending = [client.publish(topic, "0", qos=1) for topic in (TOPIC, JUMP_TOPIC)]
+                pending = [
+                    client.publish(topic, "0", qos=1)
+                    for topic in TOPICS
+                ]
                 deadline = time.monotonic() + 0.5
                 while time.monotonic() < deadline and not all(p.is_published() for p in pending):
                     if client.loop(timeout=0.01) != mqtt.MQTT_ERR_SUCCESS:

@@ -5,7 +5,7 @@
     "opcDataMode": "Subscribed",
     "optWriteTimeout": 60000,
     "optWrites": false,
-    "rate": 1000,
+    "rate": 100,
     "readAfterWrite": false
   }
 }

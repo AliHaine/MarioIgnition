@@ -41,6 +41,36 @@
       },
       {
         "meta": {
+          "name": "world_1_1_terrain"
+        },
+        "position": {
+          "height": 1,
+          "width": 16
+        },
+        "propConfig": {
+          "position.x": {
+            "binding": {
+              "config": {
+                "expression": "-{[default]camera/CameraX} / 1280.0"
+              },
+              "type": "expr"
+            }
+          }
+        },
+        "props": {
+          "fit": {
+            "mode": "fill"
+          },
+          "source": "/system/images/background/world_1_1_terrain.png",
+          "style": {
+            "imageRendering": "pixelated",
+            "transition": "left 100ms linear"
+          }
+        },
+        "type": "ia.display.image"
+      },
+      {
+        "meta": {
           "name": "mario_0001"
         },
         "position": {
@@ -90,36 +120,6 @@
           "style": {
             "imageRendering": "pixelated",
             "transition": "left 100ms linear, top 100ms linear"
-          }
-        },
-        "type": "ia.display.image"
-      },
-      {
-        "meta": {
-          "name": "world_1_1_terrain"
-        },
-        "position": {
-          "height": 0.0014,
-          "width": 0.0075
-        },
-        "propConfig": {
-          "position.x": {
-            "binding": {
-              "config": {
-                "expression": "-{[default]camera/CameraX} / 1280.0"
-              },
-              "type": "expr"
-            }
-          }
-        },
-        "props": {
-          "fit": {
-            "mode": "fill"
-          },
-          "source": "/system/images/background/world_1_1_terrain.png",
-          "style": {
-            "imageRendering": "pixelated",
-            "transition": "left 100ms linear"
           }
         },
         "type": "ia.display.image"

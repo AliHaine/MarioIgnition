@@ -9,7 +9,34 @@
     }
   },
   {
+    "name": "direction_y",
+    "tagType": "AtomicTag",
+    "usr": {
+      "dataType": "Int8",
+      "enabled": true,
+      "readOnly": true
+    }
+  },
+  {
     "name": "jump",
+    "tagType": "AtomicTag",
+    "usr": {
+      "dataType": "Int8",
+      "enabled": true,
+      "readOnly": true
+    }
+  },
+  {
+    "name": "run",
+    "tagType": "AtomicTag",
+    "usr": {
+      "dataType": "Int8",
+      "enabled": true,
+      "readOnly": true
+    }
+  },
+  {
+    "name": "spin_jump",
     "tagType": "AtomicTag",
     "usr": {
       "dataType": "Int8",

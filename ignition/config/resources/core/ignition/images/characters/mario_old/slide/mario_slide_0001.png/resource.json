@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "mario_slide_0001.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-14T22:31:33Z"
+    },
+    "size": 610,
+    "lastModificationSignature": "b75836ce45e09ce274795529b650e552992348e1078577a930f8e9027cc2abbc",
+    "height": 32
+  }
+}
