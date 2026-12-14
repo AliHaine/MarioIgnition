@@ -1,0 +1,61 @@
+SUPER MARIO WORLD - YOSHI'S ISLAND 1 - PARALLAXE POUR LE CADRE 1280 x 720
+
+IMPORTER UNIQUEMENT CES DEUX PNG DANS IMAGE MANAGEMENT > background :
+world_1_1_background.png   3072 x 180, fond opaque
+world_1_1_terrain.png      5120 x 180, terrain transparent
+
+Sources deja presentes dans le projet :
+- original_background/fond_original_complet.png : fond intact, recadre a Y=224
+- ready_for_ignition/03_terrain.png : copie identique, aucune modification
+
+Le ciel, les collines et les nuages du fond restent ensemble.
+Les six repetitions du motif original de 512 px couvrent tout le niveau,
+y compris avec CameraX=19200 et un defilement du fond a 50%.
+Pas de lissage, de reconstruction du dessin ni de redimensionnement des PNG.
+Le cadre reste notre adaptation 16:9 ; il ne devient pas le cadre SNES original.
+
+GAME > ROOT : garder mode=percent, aspectRatio=16:9,
+props.style.overflow=hidden et Game.props.defaultSize=1280 x 720.
+
+ORDRE VISUEL DU FOND VERS L'AVANT : fond, terrain, Mario.
+Ajouter une Image pour le fond et reutiliser world_1_1_scroll pour le terrain.
+Si necessaire, utiliser les commandes d'ordre visuel du Designer pour mettre
+le fond derriere le terrain, puis Mario devant le terrain.
+
+IMAGE FOND :
+props.source = /system/images/background/world_1_1_background.png
+props.fit.mode = fill
+props.style.imageRendering = pixelated
+position.y = 0
+position.width = 9.6
+position.height = 1
+position.x : binding Expression
+-{[default]camera/CameraX} * 0.5 / 1280.0
+
+IMAGE TERRAIN (ancien composant world_1_1_scroll) :
+props.source = /system/images/background/world_1_1_terrain.png
+props.fit.mode = fill
+props.style.imageRendering = pixelated
+position.y = 0
+position.width = 16
+position.height = 1
+position.x : binding Expression, identique a l'existant
+-{[default]camera/CameraX} / 1280.0
+
+Ces largeurs sont des proportions dans un Coordinate Container en mode percent :
+9.6 correspond a 12288/1280, 16 correspond a 20480/1280.
+Ne pas saisir 9.6% ou 16%, ni mettre les largeurs dans props.fit.
+
+Mario conserve ses bindings et ses dimensions actuels.
+Les tags, les scripts, le JSON des collisions et le Y du terrain ne changent pas.
+Ne pas garder l'ancien PNG fusionne comme calque supplementaire.
+
+TEST : lors d'un deplacement CameraX de 128 px, le terrain se decale de 128 px
+vers la gauche et le fond de 64 px dans le repere logique 1280 x 720.
+Le mouvement apparent commence quand la camera suit Mario, pas des son premier pas.
+
+Sources des rips : Nintendo, The Spriters Resource.
+Backgrounds : https://www.spriters-resource.com/snes/smarioworld/asset/4584/
+Terrain : https://www.spriters-resource.com/snes/smarioworld/asset/110271/
+Les objets interactifs retires du terrain precedent ne sont pas reintroduits.
+Aucun import ni modification effectue dans Ignition par cet outil.

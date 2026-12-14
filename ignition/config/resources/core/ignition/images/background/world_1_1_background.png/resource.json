@@ -5,17 +5,17 @@
   "restricted": false,
   "overridable": true,
   "files": [
-    "world_1_1.png"
+    "world_1_1_background.png"
   ],
   "attributes": {
-    "size": 67945,
-    "lastModificationSignature": "88d7954355a64b150bc7ebad418795f76e0c798dd2bf5f720bff53aed2f28154",
-    "width": 5120,
+    "width": 3072,
     "format": "PNG",
     "lastModification": {
       "actor": "admin",
-      "timestamp": "2026-11-30T23:21:14Z"
+      "timestamp": "2026-12-14T19:33:33Z"
     },
+    "size": 60527,
+    "lastModificationSignature": "469d748fa7e389d815a77204401c7a8b8898ef4f9c14e5055692d6999026390c",
     "height": 180
   }
 }

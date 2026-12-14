@@ -5,7 +5,7 @@ def handleTimerEvent():
     clock = system.util.getGlobals()
     now = System.nanoTime()
 
-    key = "MarioIgnition.MainLoopClock"
+    key = "MarioIgnitdaion.MainLoopClock"
     last = clock.get(key, now - 20000000)
     clock[key] = now
 

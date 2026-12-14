@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "world_1_1_terrain.png"
+  ],
+  "attributes": {
+    "width": 5120,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-14T19:33:33Z"
+    },
+    "size": 32453,
+    "lastModificationSignature": "def655a1872acce40c04148a1fe6fa4cf8184cb278e295a0484a7c3935ac957c",
+    "height": 180
+  }
+}

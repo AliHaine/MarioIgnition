@@ -11,17 +11,17 @@
     "children": [
       {
         "meta": {
-          "name": "world_1_1_scroll"
+          "name": "world_1_1_background"
         },
         "position": {
           "height": 1,
-          "width": 16
+          "width": 9.6
         },
         "propConfig": {
           "position.x": {
             "binding": {
               "config": {
-                "expression": "-{[default]camera/CameraX} / 1280.0"
+                "expression": "-{[default]camera/CameraX} * 0.5 / 1280.0"
               },
               "type": "expr"
             }
@@ -31,9 +31,10 @@
           "fit": {
             "mode": "fill"
           },
-          "source": "/system/images/background/world_1_1.png",
+          "source": "/system/images/background/world_1_1_background.png",
           "style": {
-            "imageRendering": "pixelated"
+            "imageRendering": "pixelated",
+            "transition": "left 100ms linear"
           }
         },
         "type": "ia.display.image"
@@ -87,7 +88,38 @@
             "mode": "contain"
           },
           "style": {
-            "imageRendering": "pixelated"
+            "imageRendering": "pixelated",
+            "transition": "left 100ms linear, top 100ms linear"
+          }
+        },
+        "type": "ia.display.image"
+      },
+      {
+        "meta": {
+          "name": "world_1_1_terrain"
+        },
+        "position": {
+          "height": 0.0014,
+          "width": 0.0075
+        },
+        "propConfig": {
+          "position.x": {
+            "binding": {
+              "config": {
+                "expression": "-{[default]camera/CameraX} / 1280.0"
+              },
+              "type": "expr"
+            }
+          }
+        },
+        "props": {
+          "fit": {
+            "mode": "fill"
+          },
+          "source": "/system/images/background/world_1_1_terrain.png",
+          "style": {
+            "imageRendering": "pixelated",
+            "transition": "left 100ms linear"
           }
         },
         "type": "ia.display.image"
@@ -97,8 +129,8 @@
       "name": "root"
     },
     "position": {
-      "x": 0,
-      "y": -1
+      "x": -0.0048,
+      "y": -1.0014
     },
     "props": {
       "aspectRatio": "16:9",
